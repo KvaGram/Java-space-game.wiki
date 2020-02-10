@@ -18,7 +18,7 @@ Key skills: Leadership, diplomacy, perception
 
 Restrictions to assignment: None
 
-### Bridge shift job
+### Bridge duty job
 Work slots: 12
 
 Description:
